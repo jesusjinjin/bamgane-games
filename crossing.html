@@ -6,9 +6,9 @@
 <meta http-equiv="cache-control" content="no-cache">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1a2e'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='none' stroke='%23ec4899' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23ec4899'/%3E%3C/svg%3E">
 <title>성문까지 콩콩</title>
-<link rel="stylesheet" href="common.css?v=254">
-<script src="common.js?v=254"></script>
-<script src="sound.js?v=254"></script>
+<link rel="stylesheet" href="common.css?v=255">
+<script src="common.js?v=255"></script>
+<script src="sound.js?v=255"></script>
 <style>
   :root { --accent-1: #f9a8d4; --accent-2: #db2777; }
 
@@ -35,7 +35,7 @@
 
   <div class="topbar">
     <a class="back" href="index.html" title="목록으로">←</a>
-    <div class="tile sm pic"><img src="assets/_icons/crossing-sweets.webp?v=254" alt=""></div>
+    <div class="tile sm pic"><img src="assets/_icons/crossing-sweets.webp?v=255" alt=""></div>
     <div class="titles">
       <h1>성문까지 콩콩</h1>
       <p>Hop to the Gate</p>
@@ -662,8 +662,8 @@ const 새그림 = ["bike1", "taxi1", "minicar1", "scooter1", "icecream2", "tanke
                 "cookie-raft", "log-choco", "log-pretzel", "donut-straw", "donut-choco", "donut-matcha", "croc", "croc-open",
                 "marsh-pink", "marsh-blue", "wormb1", "wormb2", "train2-head", "train2-body",
                 "donut2-straw", "donut2-choco", "donut2-matcha", "caramel", "fish", "b-throw", "jelly-ball", "jelly-splat"];      // 도넛 다시 그린 것 — 구멍이 크고 또렷하다 (있으면 이쪽)
-for (const n of 새그림) { const im = new Image(); im.src = "assets/crossing/" + n + ".webp?v=254"; 그림[n] = im; }
-for (const n of 그림목록) { const im = new Image(); im.src = "assets/crossing/" + n + ".webp?v=254"; 그림[n] = im; }
+for (const n of 새그림) { const im = new Image(); im.src = "assets/crossing/" + n + ".webp?v=255"; 그림[n] = im; }
+for (const n of 그림목록) { const im = new Image(); im.src = "assets/crossing/" + n + ".webp?v=255"; 그림[n] = im; }
 const 있나 = (n) => 그림[n] && 그림[n].complete && 그림[n].naturalWidth > 0;
 const 그림다옴 = () => 그림목록.every(있나);
 // 원본(png) 폭 — webp 를 줄여 저장해도 원본 좌표로 계산하려고. 캐릭터는 768
@@ -1373,7 +1373,7 @@ function 발밑소리(r, 모) {
    원음은 200→420Hz 로 낮아 노트북 스피커에서 16dB 더 깎인다 → 1.4배속(약 6반음 위, 280→590Hz)으로 틀어 그 차이를 8dB 로 줄였다.
    점프는 한 판에 수십 번 울리는 가장 잦은 소리라 발소리처럼 평균보다 6dB 아래에 둔다 (2026-10-11 사용자: 0.75 로 넣었더니 "유독 크다").
    vol 0.26 · 1.4배속 = 헤드폰 -31.0 · 노트북 -39.0 (0.75 일 땐 -21.8 · -29.8). 재생 속도 ±5% 흩음. 파일이 아직 안 왔으면 예전 "콩" 으로 */
-Sound.use({ hop: "assets/_sounds/crossing/hop.mp3?v=254" });
+Sound.use({ hop: "assets/_sounds/crossing/hop.mp3?v=255" });
 
 function 소식처리() {
   const 소식 = 엔진.g.소식;
